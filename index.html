@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="sttyle.css">
+</head>
+<body>
+    <h1 class="myH1">Rock-Paper-Scissors</h1>
+    <div class="choices">
+        <button onclick="choice('rock')" >👊</button>
+        <button onclick="choice('paper')">✋</button>
+        <button onclick="choice('scissors')">✌</button>
+    </div>
+    <div id="player">PLAYER:</div>
+    <div id="computer">COMPUTER:</div>
+    
+    <div class="score">(YOU)-(BOT)</div>
+    <div class="score"><span id="playerCount" class="win">0</span> - <span id="computerCount" class="loss">0</span></div>
+    <div id="results"></div>
+    <!--<div id="playerCount">player:0</div>
+    <div id="computerCount">computer:0</div>--> 
+
+    <script src="index.js"></script>
+</body>
+</html>

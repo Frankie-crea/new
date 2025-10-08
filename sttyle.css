@@ -1,0 +1,43 @@
+body{
+    margin: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.myH1{
+    font-size: 3em;
+    color: hsl(0, 0%, 65%);
+}
+.choices{
+    margin-bottom: 20px;
+}
+.choices button{
+    font-size: 7.5rem;
+    padding: 10px 15px;
+    border-radius: 250px;
+    border: 0px;
+    width: 200px;
+    margin: 10px;
+    background-color: hsl(240, 100%, 60%);
+    transition: background-color 0.5s ease;
+}
+.choices button:hover{
+    background-color: hsl(240, 100%, 70%);
+}
+#player, #computer{
+    font-size: 2em;
+    margin: 5px;
+    
+}
+#results,#playerCount,#computerCount{
+    font-size: 2em;
+}
+.win{
+    color:green ;
+}
+.loss{
+    color: red;
+}
+.score{
+    font-size: 2em;
+}
